@@ -31,10 +31,10 @@ jobs:
 
     - name: Lint PHP files
       run: |
-        phplint -vvv --no-cache
+        phplint lint -vvv --no-interaction
 
     - name: PHPUnit test
-      uses: php-actions/phpunit@v2
+      uses: php-actions/phpunit@v4
       with:
         php_version: ${{ matrix.php }}
         version: ${{ matrix.phpunit }}

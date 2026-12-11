@@ -8,7 +8,7 @@
 	},
 	"require": {
 		"php": ">=8.2",
-		"twig/twig": "3.28.0",
+		"twig/twig": "3.31.1",
 		"symfony/polyfill-mbstring": "1.20",
 		"defuse/php-encryption": "2.0.3",
 		"monolog/monolog": "^2.8.0"
@@ -35,6 +35,16 @@
 			"namespace_prefix": "Dreitier\\Nadi\\Vendor",
 			"classmap_prefix": "Dreitier_Nadi_Vendor_",
 			"constant_prefix": "DREITIER_NADI_VENDOR_"
+		}
+	},
+	"config": {
+		"policy": {
+			"advisories": {
+				"ignore": {
+					"brianhenryie/strauss": "only during build process", 
+					"league/flysystem": "only during build process, used by strauss"
+				}
+			}
 		}
 	}
 }

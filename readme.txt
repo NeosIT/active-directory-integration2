@@ -2,7 +2,7 @@
 Contributors: dreitier,dreitierci,schakko,neosit
 Tags: authentication, active directory, ldap, windows, sso
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: REPLACE_VERSION_BY_CI
 License: GPLv3
 Donate link: https://active-directory-wp.com
@@ -125,6 +125,11 @@ It is __not__ possible to activate *NADI* for a site inside a network.
 == Changelog ==
 
 For detailed information you can visit the official [GitHub repository of Next Active Directory Integration](https://github.com/NeosIT/active-directory-integration2)
+
+= 3.2.5 =
+* CHANGED: WordPress 7.2 compatibility has been checked
+* CHANGED: Update to twig/twig:3.31.1 and also updated twig-patcher
+* CHANGED: Added brianhenryie/strauss to security advisory ignore list; only used during build
 
 = 3.2.4 =
 * CHANGED: WordPress 7.1 compatibility has been checked

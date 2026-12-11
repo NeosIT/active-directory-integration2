@@ -52,4 +52,17 @@ foreach (new RecursiveIteratorIterator($iterator) as $file) {
 	}
 }
 
+// twig/twig:3.30: update dynamically injected string "private \\Twig\\Runtime\\EscaperRuntime" with re-mapped version
+$moduleNodeClass = VENDOR_REPACKAGED_DIR . '/' . TWIG_DIR . '/Node/ModuleNode.php';
+
+if (file_exists($moduleNodeClass)) {
+
+	$content = file_get_contents($moduleNodeClass);
+	$content = str_replace('private \\\\Twig\\\\Runtime\\\\EscaperRuntime', 'private \\Dreitier\\Nadi\\Vendor\\Twig\\Runtime\\EscaperRuntime', $content);
+	file_put_contents($moduleNodeClass, $content);
+
+	echo "twig/twig:>=3.30 $moduleNodeClass patched" . PHP_EOL;
+}
+
+
 include_once(VENDOR_REPACKAGED_DIR . "/autoload.php");
